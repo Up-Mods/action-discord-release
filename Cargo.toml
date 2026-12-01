@@ -5,7 +5,7 @@ edition = "2024"
 [dependencies]
 clap = { version = "4.6.1", features = ["derive"] }
 tracing = { version = "0.1.44", features = ["async-await"] }
-twilight-http = { version = "0.17.1", default-features = false, features = ["rustls-webpki-roots", "decompression"] }
+twilight-http = { version = "0.18.0", default-features = false, features = ["rustls-webpki-roots", "decompression"] }
 twilight-mention = "0.17.0"
 twilight-model = "0.17.1"
 twilight-util = { version = "0.17.0", features = ["builder", "link"] }
